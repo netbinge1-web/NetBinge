@@ -171,6 +171,72 @@
                 grid-template-columns: 1fr;
             }
         }
+
+
+/* --- ESTILOS PARA EL BOTÓN DE PROMO PARPADEANTE --- */
+
+.promo-wa-fixed {
+    /* POSICIONAMIENTO: Se ancla a la esquina superior izquierda de la IMAGEN */
+    position: absolute;
+    top: 5.5%;  /* Ajuste vertical preciso basado en tu imagen */
+    left: 4%;   /* Ajuste horizontal preciso basado en tu imagen */
+    transform: translateY(-50%); /* Centra el botón verticalmente respecto a la línea de texto */
+    
+    /* ESTILO VISUAL DEL BOTÓN */
+    background-color: #25d366; /* Verde WhatsApp */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem; /* Un poco más grande para que destaque */
+    padding: 10px 20px;
+    border-radius: 12px; /* Esquinas redondeadas como en el diseño */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Espacio entre el icono y el texto */
+    z-index: 10; /* Asegura que esté por encima de la imagen */
+    
+    /* ANIMACIÓN DEL PARPADEO */
+    animation: flash_border_and_background 2.2s infinite ease-in-out;
+}
+
+/* Transición suave al pasar el ratón */
+.promo-wa-fixed:hover {
+    transform: translateY(-50%) scale(1.05);
+}
+
+/* --- DEFINICIÓN DE LA ANIMACIÓN DE PARPADEO --- */
+@keyframes flash_border_and_background {
+    0%, 100% {
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4), 0 0 0 0px #25d366;
+        opacity: 1;
+    }
+    50% {
+        /* Crea el efecto de parpadeo expandiendo una "sombra" que parece un borde */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4), 0 0 20px 8px rgba(37, 211, 102, 0.4);
+        opacity: 0.9;
+    }
+}
+/* --- AJUSTES PARA MÓVILES (Celulares y iPhone) --- */
+@media (max-width: 600px) {
+    .promo-wa-fixed {
+        /* Aumentamos font-size para que no se vea pequeño */
+        font-size: 1.4rem !important; 
+        padding: 12px 22px !important;
+        
+        /* Ajustamos la posición para que no tape el logo de ChatGPT en pantallas angostas */
+        top: 6.5% !important;
+        left: 2% !important;
+        border-radius: 12px !important;
+        gap: 6px !important;
+    }
+
+    /* Aseguramos que el icono de WhatsApp también crezca en móvil */
+    .promo-wa-fixed i {
+        font-size: 1.8rem !important;
+    }
+}
     </style>
 </head>
 <body>
@@ -180,10 +246,15 @@
     </a>
 
     <div style="width: 100%; text-align: center; background-color: var(--negro-fondo);">
-        <img src="baner.png" alt="Banner NetBinge" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
-        <img src="bancos.png" alt="Bancos" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
-        <img src="promo.png" alt="Promoción Especial" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
-    </div>
+        <img src="baner.webp" alt="Banner NetBinge" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
+        <img src="bancos.webp" alt="Bancos" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
+        <div style="position: relative; display: inline-block; margin-top: 20px;">
+    <img src="promo.webp" alt="Promoción Especial" style="max-width: 1200px; width: 100%; height: auto; display: block; margin: 0 auto;">
+
+    <a href="https://wa.me/573204100388?text=Hola,%20deseo%20aprovechar%20la%20promo%20de%20ChatGPT" class="promo-wa-fixed">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+</div>
 
 <div style="text-align: center; margin: 10px 0 10px 0;">
             <a href="https://wa.me/573204100388?text=Hola,%20deseo%20adquirir%20ChatGPT%20Plus" 
