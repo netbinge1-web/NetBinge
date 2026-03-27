@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetBinge - Ofertas Especiales</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --rojo-principal: #e50914;
+            --negro-fondo: #0a0a0a;
+            --blanco: #ffffff;
+            --verde-whatsapp: #25d366;
+            --gris-claro: #f4f4f4;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--negro-fondo);
+            color: var(--blanco);
+            line-height: 1.6;
+        }
+
+        /* --- ENCABEZADO --- */
+        header {
+            background-color: var(--rojo-principal);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--blanco);
+        }
+
+        .logo-main {
+            max-width: 180px;
+            margin-bottom: 10px;
+            border-radius: 20px;
+        }
+
+        .header-info {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 15px auto;
+            max-width: 500px;
+            font-size: 0.9rem;
+            border-left: 5px solid #ffcc00;
+        }
+
+        /* --- CONTENEDOR DE OFERTAS --- */
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2.section-title {
+            text-align: center;
+            margin: 40px 0 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 2px solid var(--rojo-principal);
+            display: inline-block;
+            width: 100%;
+            color: var(--blanco);
+        }
+
+        .grid-planes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        /* --- TARJETAS --- */
+        .card {
+            background: var(--blanco);
+            color: #333;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid var(--gris-claro);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--rojo-principal);
+        }
+
+        .logos-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            min-height: 60px;
+        }
+
+        .logos-container img {
+            height: 45px;
+            width: 45px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            color: var(--rojo-principal);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+            min-height: 40px;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #111;
+            margin: 10px 0;
+        }
+
+        /* --- BOTONES WHATSAPP --- */
+        .btn-whatsapp-oferta {
+            background-color: var(--verde-whatsapp);
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background 0.3s;
+            width: 100%;
+        }
+
+        .btn-whatsapp-oferta:hover {
+            background-color: #128c7e;
+        }
+
+        /* BOTÓN FLOTANTE */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--verde-whatsapp);
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .grid-planes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/573204100388?text=Hola!%20Quiero%20consultar%20una%20oferta" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div style="width: 100%; text-align: center; background-color: var(--negro-fondo);">
+        <img src="baner.png" alt="Banner NetBinge" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
+        <img src="bancos.png" alt="Bancos" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
+        <img src="promo.png" alt="Promoción Especial" style="width: 100%; max-width: 1200px; height: auto; margin: 0 auto; display: block;">
+    </div>
+
+<div style="text-align: center; margin: 10px 0 10px 0;">
+            <a href="https://wa.me/573204100388?text=Hola,%20deseo%20adquirir%20ChatGPT%20Plus" 
+               style="background-color: #25d366; color: white; text-decoration: none; padding: 15px 30px; border-radius: 50px; font-weight: bold; font-size: 1.2rem; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
+                <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i> Solicitar ChatGPT Plus
+            </a>
+        </div>
+    <div class="container">
+                <img src="duo.png" alt="Ofertas Dúo" style="width: 100%; max-width: 400px; height: auto; margin: 10px auto 20px; display: block;">
+        <div class="grid-planes">
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="disney.png" alt="Disney+"></div><h3>Netflix + Disney+</h3><div class="price">$26.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Netflix%20y%20Disney" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="prime.png" alt="Prime Video"></div><h3>Netflix + Prime Video</h3><div class="price">$20.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Netflix%20y%20Prime" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="max.png" alt="HBO Max"></div><h3>Netflix + HBO Max</h3><div class="price">$21.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Netflix%20y%20HBO%20Max" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="crunchyroll.png" alt="Crunchyroll"></div><h3>Netflix + Crunchyroll</h3><div class="price">$23.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Netflix%20y%20Crunchyroll" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="paramount.png" alt="Paramount+"></div><h3>Netflix + Paramount+</h3><div class="price">$23.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Netflix%20y%20Paramount" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="youtube.png" alt="YouTube"></div><h3>Netflix + YouTube</h3><div class="price">$25.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Netflix%20y%20YouTube" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="vix.png" alt="ViX"></div><h3>Netflix + ViX</h3><div class="price">$23.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Netflix%20y%20ViX" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="disney.png" alt="Disney+"><img src="prime.png" alt="Prime Video"></div><h3>Disney+ + Prime Video</h3><div class="price">$20.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Disney%20y%20Prime" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="disney.png" alt="Disney+"><img src="max.png" alt="HBO Max"></div><h3>Disney+ + HBO Max</h3><div class="price">$20.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Disney%20y%20HBO%20Max" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="disney.png" alt="Disney+"><img src="paramount.png" alt="Paramount+"></div><h3>Disney+ + Paramount+</h3><div class="price">$23.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Disney%20y%20Paramount" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="prime.png" alt="Prime Video"><img src="max.png" alt="HBO Max"></div><h3>Prime Video + HBO Max</h3><div class="price">$15.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Prime%20y%20HBO%20Max" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="prime.png" alt="Prime Video"><img src="paramount.png" alt="Paramount+"></div><h3>Prime Video + Paramount+</h3><div class="price">$15.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20Prime%20y%20Paramount" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="max.png" alt="HBO Max"><img src="crunchyroll.png" alt="Crunchyroll"></div><h3>HBO Max + Crunchyroll</h3><div class="price">$15.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20oferta%20Duo:%20HBO%20Max%20y%20Crunchyroll" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+        </div>
+
+       <img src="trio.png" alt="Ofertas Trío" style="width: 100%; max-width: 400px; height: auto; margin: 40px auto 20px; display: block;">
+        <div class="grid-planes">
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="disney.png" alt="Disney+"><img src="prime.png" alt="Prime Video"></div><h3>Netflix + Disney+ + Prime Video</h3><div class="price">$30.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Netflix,%20Disney%20y%20Prime" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="disney.png" alt="Disney+"><img src="max.png" alt="HBO Max"></div><h3>Netflix + Disney+ + HBO Max</h3><div class="price">$30.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Netflix,%20Disney%20y%20HBO%20Max" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="disney.png" alt="Disney+"><img src="crunchyroll.png" alt="Crunchyroll"></div><h3>Netflix + Disney+ + Crunchyroll</h3><div class="price">$33.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Netflix,%20Disney%20y%20Crunchyroll" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="prime.png" alt="Prime Video"><img src="max.png" alt="HBO Max"></div><h3>Netflix + Prime Video + HBO Max</h3><div class="price">$25.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Netflix,%20Prime%20y%20HBO%20Max" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="prime.png" alt="Prime Video"><img src="crunchyroll.png" alt="Crunchyroll"></div><h3>Netflix + Prime Video + Crunchyroll</h3><div class="price">$27.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Netflix,%20Prime%20y%20Crunchyroll" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="prime.png" alt="Prime Video"><img src="paramount.png" alt="Paramount+"></div><h3>Netflix + Prime Video + Paramount+</h3><div class="price">$27.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Netflix,%20Prime%20y%20Paramount" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="vix.png" alt="ViX"><img src="crunchyroll.png" alt="Crunchyroll"></div><h3>Netflix + ViX + Crunchyroll</h3><div class="price">$28.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Netflix,%20Vix%20y%20Crunchyroll" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="disney.png" alt="Disney+"><img src="prime.png" alt="Prime Video"><img src="max.png" alt="HBO Max"></div><h3>Disney+ + Prime Video + HBO Max</h3><div class="price">$25.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Disney,%20Prime%20y%20HBO%20Max" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="disney.png" alt="Disney+"><img src="prime.png" alt="Prime Video"><img src="crunchyroll.png" alt="Crunchyroll"></div><h3>Disney+ + Prime Video + Crunchyroll</h3><div class="price">$28.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Disney,%20Prime%20y%20Crunchyroll" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="disney.png" alt="Disney+"><img src="max.png" alt="HBO Max"><img src="vix.png" alt="ViX"></div><h3>Disney+ + HBO Max + ViX</h3><div class="price">$28.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Disney,%20HBO%20Max%20y%20Vix" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="paramount.png" alt="Paramount+"><img src="max.png" alt="HBO Max"><img src="disney.png" alt="Disney+"></div><h3>Paramount+ + HBO Max + Disney+</h3><div class="price">$28.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20Paramount,%20HBO%20Max%20y%20Disney" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="max.png" alt="HBO Max"><img src="vix.png" alt="ViX"><img src="prime.png" alt="Prime Video"></div><h3>HBO Max + ViX + Prime Video</h3><div class="price">$20.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20el%20Trio:%20HBO%20Max,%20Vix%20y%20Prime" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+        </div>
+
+    <img src="4pantallas.png" alt="Súper Oferta" style="width: 100%; max-width: 400px; height: auto; margin: 40px auto 20px; display: block;">
+        <div class="grid-planes">
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="disney.png" alt="Disney+"><img src="max.png" alt="HBO Max"><img src="prime.png" alt="Prime Video"></div><h3>Netflix + Disney+ + HBO Max + Prime</h3><div class="price">$32.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20Super%20Oferta%20de%2032mil" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="disney.png" alt="Disney+"><img src="max.png" alt="HBO Max"><img src="vix.png" alt="ViX"></div><h3>Netflix + Disney+ + HBO Max + ViX</h3><div class="price">$35.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20Super%20Oferta%20de%2035mil%20con%20Vix" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="netflix.png" alt="Netflix"><img src="prime.png" alt="Prime Video"><img src="max.png" alt="HBO Max"><img src="paramount.png" alt="Paramount+"></div><h3>Netflix + Prime + HBO Max + Paramount+</h3><div class="price">$35.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20Super%20Oferta%20de%2035mil%20con%20Paramount" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="prime.png" alt="Prime Video"><img src="disney.png" alt="Disney+"><img src="vix.png" alt="ViX"><img src="paramount.png" alt="Paramount+"></div><h3>Prime + Disney+ + ViX + Paramount+</h3><div class="price">$35.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20Super%20Oferta%20de%2035mil%20Prime%20y%20Disney" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="disney.png" alt="Disney+"><img src="max.png" alt="HBO Max"><img src="prime.png" alt="Prime Video"><img src="crunchyroll.png" alt="Crunchyroll"></div><h3>Disney+ + HBO Max + Prime + Crunchyroll</h3><div class="price">$31.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20Super%20Oferta%20de%2031mil%20con%20Disney" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+            <div class="card"><div class="logos-container"><img src="max.png" alt="HBO Max"><img src="vix.png" alt="ViX"><img src="prime.png" alt="Prime Video"><img src="paramount.png" alt="Paramount+"></div><h3>HBO Max + ViX + Prime + Paramount+</h3><div class="price">$31.000</div><a href="https://wa.me/573204100388?text=Me%20interesa%20la%20Super%20Oferta%20de%2031mil%20con%20HBO" class="btn-whatsapp-oferta">CONSULTA OFERTA</a></div>
+        </div>
+
+        <img src="mega.png" alt="Mega Oferta" style="width: 100%; max-width: 400px; height: auto; margin: 40px auto 20px; display: block;">
+        <div class="grid-planes" style="grid-template-columns: 1fr; max-width: 500px; margin: auto;">
+            <div class="card" style="border: 3px solid #ffcc00; box-shadow: 0px 0px 15px rgba(255, 204, 0, 0.4);">
+                <div class="logos-container" style="gap: 15px;">
+                    <img src="netflix.png" alt="Netflix">
+                    <img src="prime.png" alt="Prime Video">
+                    <img src="paramount.png" alt="Paramount+">
+                    <img src="vix.png" alt="ViX">
+                    <img src="max.png" alt="HBO Max">
+                </div>
+                <h3>El Combo Definitivo</h3>
+                <p>Netflix + Prime Video + Paramount+ + ViX + HBO Max</p>
+                <div class="price" style="color: var(--rojo-principal);">$38.000</div>
+                <a href="https://wa.me/573204100388?text=Me%20interesa%20la%20MEGA%20OFERTA%20de%2038mil" class="btn-whatsapp-oferta" style="background-color: #ffcc00; color: #000;">¡LO QUIERO TODO!</a>
+            </div>
+        </div>
+
+       <img src="ia.png" alt="Inteligencia Artificial" style="width: 100%; max-width: 400px; height: auto; margin: 40px auto 20px; display: block;">
+        <div class="grid-planes">
+            <div class="card" style="border: 2px solid var(--verde-whatsapp);">
+                <div class="logos-container">
+                    <img src="chatgpt verde.png" alt="ChatGPT">
+                </div>
+                <h3>ChatGPT Pro</h3>
+                <p>Acceso ilimitado, imágenes y archivos</p>
+                <div class="price">$25.000 <small>/mes</small></div>
+                <a href="https://wa.me/573204100388?text=Quiero%20ChatGPT%20Pro" class="btn-whatsapp-oferta">ADQUIRIR YA</a>
+            </div>
+
+            <div class="card">
+                <div class="logos-container">
+                    <img src="gemini.png" alt="Gemini">
+                </div>
+                <h3>Gemini Pro</h3>
+                <p>30 días de máxima potencia</p>
+                <div class="price">$28.000</div>
+                <a href="https://wa.me/573204100388?text=Quiero%20Gemini%20Pro" class="btn-whatsapp-oferta">ADQUIRIR YA</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer style="text-align: center; padding: 40px; color: #666; font-size: 0.8rem;">
+        &copy; 2026 NetBinge - Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
